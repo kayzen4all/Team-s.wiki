@@ -11,8 +11,10 @@ will appear as a table with two rows and three columns. Additionally,
 
 |one|two|three|
 
+![Shock](https://github.com/user-attachments/assets/86b1adba-9830-4ca6-aa18-3cf405cb3a41)
+
 To create a blockquote, simple embed the text between #+BEGIN_QUOTE and #+END_QUOTE. An example quote block is displayed below:
 #+BEGIN_QUOTE
 This is my quote block. Quote something nice here, otherwise there is no point in quoting.
 #+END_QUOTE
-![Shock](https://github.com/user-attachments/assets/86b1adba-9830-4ca6-aa18-3cf405cb3a41)
+
