@@ -17,5 +17,3 @@ To create a blockquote, simple embed the text between #+BEGIN_QUOTE and #+END_QU
 #+BEGIN_QUOTE
 This is my quote block. Quote something nice here, otherwise there is no point in quoting.
 #+END_QUOTE
-
-![Shock](https://github.com/user-attachments/assets/a71819f2-cacc-4ddb-832c-c27a649bbbf6)
